@@ -246,6 +246,10 @@ yarn build
 vercel deploy
 ```
 
+### Always-on Box Runtime
+
+Use [Browser Use Box](https://browser-use.com/bux) when you want this kind of Browser Use Cloud workflow to keep running from your own Linux box with a persistent browser profile, Telegram control, and scheduled background tasks. See the [open-source box repo](https://github.com/browser-use/bux) or watch the [15-second demo](https://www.tiktok.com/@browser_use/video/7639824093721758989).
+
 ### Environment Variables
 Set these in your deployment platform:
 ```env
